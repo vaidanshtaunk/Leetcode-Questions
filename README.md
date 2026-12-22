@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/vaidanshtaunk/Leetcode-Questions/tree/master/0525-contiguous-array) |
 | [0735-asteroid-collision](https://github.com/vaidanshtaunk/Leetcode-Questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/vaidanshtaunk/Leetcode-Questions/tree/master/0739-daily-temperatures) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/vaidanshtaunk/Leetcode-Questions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1254-number-of-closed-islands](https://github.com/vaidanshtaunk/Leetcode-Questions/tree/master/1254-number-of-closed-islands) |
 | [1340-jump-game-v](https://github.com/vaidanshtaunk/Leetcode-Questions/tree/master/1340-jump-game-v) |
 | [1598-crawler-log-folder](https://github.com/vaidanshtaunk/Leetcode-Questions/tree/master/1598-crawler-log-folder) |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/vaidanshtaunk/Leetcode-Questions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/vaidanshtaunk/Leetcode-Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/vaidanshtaunk/Leetcode-Questions/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Backtracking
 |  |
 | ------- |
